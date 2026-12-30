@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/lexfrei/go-unifi v0.3.1
-	github.com/oapi-codegen/runtime v1.10.1
+	github.com/oapi-codegen/runtime v1.11.0
 	github.com/stretchr/testify v1.12.1
 )
 
